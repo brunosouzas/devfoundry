@@ -1,9 +1,9 @@
 ---
 name: java
-description: "Rules for standalone Java code: the JDK and build the project declares (Maven or Gradle wrapper), dependency management, releases, resources, nulls, exceptions, stable public types and JUnit tests. Use when writing, changing, reviewing or fixing a Java application, library or CLI and its tests; recognise it by a pom.xml whose packaging is jar, war or pom (not a Mule one), a build.gradle or build.gradle.kts, or *.java sources. Triggers: Java, JDK, JUnit, JUnit 5, Maven, Gradle, Spring Boot, Mockito, AssertJ. Not for a Mule application, plugin or connector even when it has Java inside (the mule-engineering plugin of mulesmith), Groovy in a Jenkins shared library (jenkins skill), or Python code (python skill)."
+description: "Rules for standalone Java code: the JDK and build the project declares (Maven or Gradle wrapper), dependency management, releases, resources, nulls, exceptions, stable public types and JUnit tests. Use when writing, changing, reviewing or fixing a Java application, library or CLI and its tests; recognise it by a pom.xml whose packaging is jar, war or pom (not a Mule one), a build.gradle or build.gradle.kts, or *.java sources. Triggers: Java, JDK, JUnit, JUnit 5, Maven, Gradle, Spring Boot, Mockito, AssertJ. Not for a Mule application, plugin or connector even when it has Java inside (the mule-engineering plugin of the tenavu marketplace), Groovy in a Jenkins shared library (jenkins skill), or Python code (python skill)."
 license: MIT
 metadata:
-  version: "1.0.0"
+  version: "1.0.1"
   aliases: "jdk, junit, gradle, maven, spring boot"
 ---
 
@@ -14,7 +14,7 @@ What is particular to standalone Java code: an application, a library or a CLI, 
 ## When
 
 - Use for a standalone Java application, library or CLI, its build (Maven or Gradle) and its JUnit tests.
-- Not for a Mule application, plugin or connector, even when it has Java inside: those follow the `mule-engineering` skills of the public `mulesmith` marketplace, if installed.
+- Not for a Mule application, plugin or connector, even when it has Java inside: those follow the `mule-engineering` skills of the public `tenavu` marketplace, if installed.
 
 ## How to work
 
