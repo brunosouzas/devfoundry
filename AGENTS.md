@@ -7,6 +7,7 @@ Claude Code plugins with rules for other languages and tools. This file is for a
 Stack: Claude Code plugins, Markdown, YAML, Python, GitHub Actions
 Standards: none
 Delivery: D this Mac
+Model: 4 install locally
 Integration branch: `main`
 Data: none
 Spec: none
