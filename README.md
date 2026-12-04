@@ -21,7 +21,7 @@ There is **no project profile** and **no measurement**. Nothing here has been ru
 
 The three CI and pipeline plugins (`azure-devops`, `github-actions`, `jenkins`) hold rules for **writing the pipeline files** only. Your delivery process (who approves, which branch ships, how a release is made) is yours, and they leave it to your repository.
 
-**MuleSoft** (Mule 4, DataWeave, APIkit, MUnit, API contracts, integration and resilience patterns) is not here. It lives in [mulesmith](https://github.com/brunosouzas/mulesmith), which does promise a profile, verified examples and measured cases.
+**MuleSoft** (Mule 4, DataWeave, APIkit, MUnit, API contracts, integration and resilience patterns) is not here. It lives in [tenavu skills](https://github.com/tenavu/tenavu-skills) (marketplace `tenavu`), which does promise a profile, verified examples and measured cases.
 
 Devfoundry is not affiliated with Anthropic, Microsoft, GitHub, Cloudflare, Jenkins or any other vendor named in a plugin; the names identify the tools the rules are about.
 
