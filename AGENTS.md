@@ -9,7 +9,7 @@ Standards: none
 Delivery: D this Mac
 Integration branch: `main`
 Data: none
-Spec: none: every change takes the small path
+Spec: none
 Tracker: Linear brunosouzas, team SW, label plugins
 Approver: brunosouzas
 Docs: README.md, AGENTS.md, each skill's SKILL.md and rules.md; external: brain vault 10-personal/projects/workshop/ (brunosouzas)
@@ -33,3 +33,4 @@ Article: none
 - Plugin and skill names carry no brand and never change once published.
 - The description is the trigger and must be strict YAML (quote a value that contains `: `).
 - The CI and pipeline plugins hold rules for writing pipeline files; do not put a delivery process (gates, approvals, release models) in them.
+- A change to a plugin's files bumps its `.claude-plugin/plugin.json` version, and its skill's `metadata.version` with it. Why: `claude plugin update` installs only a new version, and a rule is cited with the skill's version.
